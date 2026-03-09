@@ -2,7 +2,7 @@
 Official implementation of Unified Lifespan Brain Region Parcellation from Structural MR Images (**BrainParc**)
 
 ***
-> "[BrainParc: Unified Lifespan Brain Parcellation with Anatomy-guided Progressive Transmission](https://www.researchgate.net/publication/389177856_BrainParc_Unified_Lifespan_Brain_Parcellation_with_Anatomy-guided_Progressive_Transmission)", _ISMRM_, 2025, [Jiameng Liu, Feihong Liu, Kaicong Sun, Caiwen Jiang, Yulin Wang, Tianyang Sun, Feng Shi and <u>Dinggang Shen</u>]
+> "[BrainParc: Unified Lifespan Brain Parcellation with Anatomy-guided Progressive Transmission](https://archive.ismrm.org/2025/0017_bGyK0BQik.html)", _ISMRM_, 2025, [Jiameng Liu, Feihong Liu, Kaicong Sun, Caiwen Jiang, Yulin Wang, Tianyang Sun, Feng Shi and <u>Dinggang Shen</u>]
 
 
 > "[BrainParc: Unified Lifespan Brain Parcellation from Structural MR Images](https://www.nature.com/articles/s43588-026-00963-5)", _Nature Computational Science_, 2026, [Jiameng Liu, Feihong Liu, Kaicong Sun, Zhiming Cui, Tianyang Sun, Zehong Cao, Jiawei Huang, Shuwei Bai, Yulin Wang, Yulong Dou, Kaicheng Zhang, Caiwen Jiang, Yuyan Ge, Han Zhang, Feng Shi and <u>Dinggang Shen</u>]
@@ -15,7 +15,7 @@ Official implementation of Unified Lifespan Brain Region Parcellation from Struc
 
 ***
 
-### Main Framework
+### 🧠 Main Framework
 The entire BrainParc framework includes two parts:
 1. **`Brain extraction:`** Prerequisit for following brain tissue segmentation and region parcellation. We designed and trained an Automatic skull-strip (AutoStrip) method for lifespan T1w MRI data.
 
@@ -28,7 +28,23 @@ The entire BrainParc framework includes two parts:
 </div>
 
 ***
-### Implementation and Model Training
+
+### 🔥 Updates
+- **2026.03**: Paper accepted to [_Nature Computational Science_](https://www.nature.com/articles/s43588-026-00963-5), 2026.
+- **2026.02**: Code and pretrained model released.
+- **2025.05**: Abstract accepted to [_ISMRM_](https://archive.ismrm.org/2025/0017_bGyK0BQik.html), 2025.
+
+---
+
+### 🚧 To-Do List
+- [] Update multi-model version
+- [x] Release training code
+- [x] Release pretrained model
+- [x] Release inference script
+
+***
+
+#### 🏗️  Implementation and Model Training
 **`Step 1: Data Preparation`** Organize your project directory as follows to reproduce **BrainParc** on your own data
 
 ```shell
