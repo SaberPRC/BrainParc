@@ -204,6 +204,8 @@ You can download our pretrained model through the following link:
   <img src="figure/Label_Correspondence.png" width="80%" alt="BrainParc Framework">
 </div>
 
+A detailed label correspondence of our dk-struct and tissue maps can be find at [Label_cor.xlsx](./Pretrained_Model/Label_Cor.xlsx) This mapping is also used during training to maintain structural consistency between the tissue maps and dk-struct labels.
+
 ### [<font color=#F8B48F size=3>License</font> ](./LICENSE)
 
 
