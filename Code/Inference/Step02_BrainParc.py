@@ -651,24 +651,26 @@ def _select_top_k_region(img, k=2):
     # seg to labels
     labels, nums = _seg_to_label(img)
     rec = list()
+    if nums <= k:
+        return labels
+    else:
+        for idx in range(1, nums + 1):
+            subIdx = np.where(labels == idx)
+            rec.append(len(subIdx[0]))
+        rec_sort = rec.copy()
+        rec_sort.sort()
 
-    for idx in range(1, nums + 1):
-        subIdx = np.where(labels == idx)
-        rec.append(len(subIdx[0]))
-    rec_sort = rec.copy()
-    rec_sort.sort()
+        rec = np.array(rec)
+        index = np.where(rec >= rec_sort[-k])[0]
+        index = list(index)
 
-    rec = np.array(rec)
-    index = np.where(rec >= rec_sort[-k])[0]
-    index = list(index)
+        for idx in index:
+            labels[labels == idx + 1] = 1000000
 
-    for idx in index:
-        labels[labels == idx + 1] = 1000000
+        labels[labels != 1000000] = 0
+        labels[labels == 1000000] = 1
 
-    labels[labels != 1000000] = 0
-    labels[labels == 1000000] = 1
-
-    return labels
+        return labels
 
 
 def _dk_refine(source_dk_path, target_dk_path):
