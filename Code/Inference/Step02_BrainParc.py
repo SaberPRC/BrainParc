@@ -774,13 +774,13 @@ def _get_pred(args, model, image):
 
     m = nn.ConstantPad3d(32, 0)
     batch_size = args.crop_size
-    weight_patch = get_3d_hann_window(batch_size).numpy()
+    weight_patch = get_3d_hann_window(batch_size).numpy().astype(np.float32, copy=False)
 
     pos = calculate_patch_index((W, H, D), args.crop_size, overlap_ratio=args.overlap_ratio)
 
     # pred_rec_boundary = np.zeros((args.num_classes+1, W, H, D))
-    pred_rec_tissue = np.zeros((4, W, H, D))
-    pred_rec_dk = np.zeros((args.num_classes+1, W, H, D))
+    pred_rec_tissue = np.zeros((4, W, H, D), dtype=np.float32)
+    pred_rec_dk = np.zeros((args.num_classes + 1, W, H, D), dtype=np.float32)
 
     with torch.inference_mode():
         for start_pos in tqdm(pos):
