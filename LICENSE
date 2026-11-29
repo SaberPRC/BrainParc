@@ -1,21 +1,39 @@
-MIT License
+BrainParc Academic Research License (Non-Commercial)
 
-Copyright (c) 2024 BASIRA LAB
+Copyright (c) 2024-2026 Jiameng Liu and IDEA Lab, ShanghaiTech University. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This license covers the BrainParc software in this repository: the source code, the pretrained model weights
+distributed through the links in the README, the label tables, the figures and the documentation (together, the
+"Software"). It applies in place of any license notice inside individual files, including the Apache License 2.0
+notices in older file headers.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Permitted use. You may download, use, copy and modify the Software only for non-commercial academic research and
+   teaching at universities, hospitals and non-profit research institutions, provided that:
+   (a) this license and the copyright notice are kept with every copy or modified version;
+   (b) modified versions are clearly marked as modified and are shared only under this same license;
+   (c) publications and presentations that use the Software or results obtained with it cite:
+       Jiameng Liu et al., "BrainParc: Unified Lifespan Brain Parcellation from Structural MR Images",
+       Nature Computational Science, 2026. https://www.nature.com/articles/s43588-026-00963-5
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. No commercial use. Commercial use of the Software, in whole or in part, is not permitted in any form. This
+   includes, but is not limited to: use in or for a product or service that is sold, licensed or otherwise offered
+   for profit; use to provide paid or fee-based services (including image analysis services); use in the research
+   and development of a company or other for-profit organization; integration into commercial software or devices;
+   use of the model weights or of their outputs to train or improve a commercial model; and redistribution for a
+   fee.
+
+3. No clinical use. The Software is a research tool. It is not a medical device, has not been approved for clinical
+   use and must not be used for diagnosis, treatment or any other clinical decision.
+
+4. Example data. The test samples and example images in this repository are provided only to run and check the
+   Software. They remain subject to the data use terms of the datasets they come from and may not be redistributed
+   separately from the Software.
+
+5. No warranty and no liability. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+6. Termination. Any use outside these terms ends the rights granted by this license automatically.
+
+Questions: Jiameng Liu, JiamengLiu.PRC@gmail.com

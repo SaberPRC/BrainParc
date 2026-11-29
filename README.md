@@ -212,9 +212,9 @@ A detailed label correspondence of our dk-struct and tissue maps can be find at 
 ## 📞 Contact and License
 
 ### License
-Copyright IDEA Lab, School of Biomedical Engineering, ShanghaiTech University, Shanghai, China.
+Copyright (c) 2024-2026 Jiameng Liu and IDEA Lab, ShanghaiTech University.
 
-This project is licensed under the **MIT License**. See the [LICENSE file](/SaberPRC/BrainParc/blob/main/LICENSE) for details.
+This project is released under the **BrainParc Academic Research License (Non-Commercial)**: academic research and teaching only, no commercial use in any form, no clinical use. See the [LICENSE file](./LICENSE) for details.
 
 ### Contact
 
