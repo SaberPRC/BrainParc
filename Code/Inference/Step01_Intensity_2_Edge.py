@@ -1,12 +1,10 @@
 """
 TODO: Code for converting T1w image to edge maps of brain tissue
-#    Copyright IDEA Lab, School of Biomedical Engineering, ShanghaiTech University, Shanghai, China
+#    Copyright (c) 2024-2026 Jiameng Liu and IDEA Lab, ShanghaiTech University. All rights reserved.
 #
-#    Licensed under the Apache License, Version 2.0 (the "License");
-#    you may not use this file except in compliance with the License.
-#    You may obtain a copy of the License at
-#
-#        http://www.apache.org/licenses/LICENSE-2.0
+#    Licensed under the BrainParc Academic Research License (Non-Commercial): academic research and
+#    teaching only, no commercial use in any form, no clinical use. See the LICENSE file in the root of
+#    this repository.
 
 @Create at: ShanghaiTech University
 @Author: Jiameng Liu
